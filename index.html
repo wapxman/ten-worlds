@@ -3,95 +3,159 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TEN WORLDS — Privacy Policy / Политика конфиденциальности</title>
+<title>TEN WORLDS — Action RPG for iPhone & iPad | 10 worlds, 100 waves, 10 bosses</title>
+<meta name="description" content="TEN WORLDS is a free action RPG for iPhone and iPad. Fight through 10 worlds and 100 waves, beat 10 bosses and 28 mini-bosses, collect 54 items and close the Rift. Play solo or online with a friend.">
+<meta name="keywords" content="TEN WORLDS, action RPG, mobile RPG, iPhone RPG, boss fights, wave survival, hack and slash, fantasy game, co-op RPG, Ganfaul, Eira">
+<link rel="canonical" href="https://wapxman.github.io/ten-worlds/">
+<link rel="icon" href="img/icon.webp">
+<link rel="apple-touch-icon" href="img/icon.webp">
+<meta name="theme-color" content="#0d0b14">
+<meta name="apple-itunes-app" content="app-id=6838050526">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TEN WORLDS">
+<meta property="og:title" content="TEN WORLDS — Action RPG for iPhone & iPad">
+<meta property="og:description" content="10 worlds. 100 waves. 10 bosses. One hero. Free on the App Store.">
+<meta property="og:url" content="https://wapxman.github.io/ten-worlds/">
+<meta property="og:image" content="https://wapxman.github.io/ten-worlds/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:video" content="https://wapxman.github.io/ten-worlds/media/trailer.mp4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TEN WORLDS — Action RPG for iPhone & iPad">
+<meta name="twitter:description" content="10 worlds. 100 waves. 10 bosses. One hero. Free on the App Store.">
+<meta name="twitter:image" content="https://wapxman.github.io/ten-worlds/img/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"TEN WORLDS",
+ "url":"https://wapxman.github.io/ten-worlds/","image":"https://wapxman.github.io/ten-worlds/img/og.jpg",
+ "description":"Free action RPG for iPhone and iPad: 10 worlds, 100 waves, 10 bosses, 28 mini-bosses, 54 items, online co-op for two.",
+ "genre":["Action RPG","Role-playing game","Hack and slash"],"gamePlatform":["iOS","iPadOS","Web browser"],"operatingSystem":"iOS",
+ "applicationCategory":"GameApplication","inLanguage":["en","ru"],"playMode":["SinglePlayer","CoOp"],
+ "author":{"@type":"Organization","name":"PALLADIUM"},"publisher":{"@type":"Person","name":"Bakhtiyor Tursunov"},
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://apps.apple.com/app/id6838050526"},
+ "trailer":{"@type":"VideoObject","name":"TEN WORLDS — trailer","description":"Gameplay trailer of TEN WORLDS","thumbnailUrl":"https://wapxman.github.io/ten-worlds/img/trailer_poster.jpg","contentUrl":"https://wapxman.github.io/ten-worlds/media/trailer.mp4","uploadDate":"2026-12-02"},
+ "sameAs":["https://apps.apple.com/app/id6838050526","https://www.instagram.com/tenworlds.official/"]}
+</script>
 <style>
-  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 820px; margin: 0 auto; padding: 24px; color: #1b1b1f; }
-  h1 { font-size: 28px; margin-bottom: 4px; } h2 { font-size: 20px; margin-top: 28px; } .muted { color: #666; }
-  hr { margin: 40px 0; border: 0; border-top: 1px solid #ddd; } a { color: #1a5fb4; }
+  :root { --bg:#0d0b14; --card:#17131f; --line:#2a2433; --gold:#f2c35a; --t1:#f3efe7; --t2:#c9c2b4; --t3:#8f8777; }
+  * { box-sizing:border-box; } html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--t1); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--gold); }
+  .hero { position:relative; min-height:88vh; display:flex; align-items:flex-end; background:#000 url(img/hero.webp) center/cover no-repeat; }
+  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(13,11,20,.15) 0%,rgba(13,11,20,.35) 45%,var(--bg) 100%); }
+  .hero .in { position:relative; z-index:1; width:100%; max-width:1100px; margin:0 auto; padding:0 22px 6vh; }
+  .logo { width:min(420px,70vw); display:block; filter:drop-shadow(0 6px 18px rgba(0,0,0,.6)); }
+  h1 { font-size:clamp(26px,4vw,40px); margin:10px 0 6px; letter-spacing:.01em; }
+  .tag { color:var(--t2); font-size:clamp(16px,2vw,20px); max-width:640px; margin:0 0 22px; }
+  .cta { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .cta img { height:56px; display:block; }
+  .btn { display:inline-block; padding:14px 22px; border-radius:12px; border:1px solid var(--gold); color:var(--gold); text-decoration:none; font-weight:600; }
+  .btn:hover { background:rgba(242,195,90,.1); }
+  .free { color:var(--t3); font-size:14px; margin-top:10px; }
+  main { max-width:1100px; margin:0 auto; padding:10px 22px 60px; }
+  section { margin:56px 0; }
+  h2 { font-size:clamp(24px,3vw,32px); margin:0 0 14px; color:var(--gold); }
+  .video { width:100%; border-radius:14px; border:1px solid var(--line); background:#000; display:block; }
+  .feat { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+  .feat div { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+  .feat b { display:block; font-size:19px; margin-bottom:4px; } .feat span { color:var(--t2); font-size:15px; }
+  .gal { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:12px; }
+  .gal figure { margin:0; } .gal img { width:100%; border-radius:12px; border:1px solid var(--line); display:block; aspect-ratio:16/9; object-fit:cover; }
+  .gal figcaption { color:var(--t2); font-size:14px; margin-top:6px; }
+  .heroes { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .heroes div { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .faq dt { font-weight:700; margin-top:14px; } .faq dd { margin:4px 0 0; color:var(--t2); }
+  .ru { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; color:var(--t2); }
+  footer { border-top:1px solid var(--line); color:var(--t3); font-size:14px; padding:26px 22px 40px; text-align:center; }
+  footer a { color:var(--t2); margin:0 8px; }
 </style>
 </head>
 <body>
-<p><a href="#ru">Русская версия ниже</a></p>
-<h1>TEN WORLDS — Privacy Policy</h1>
-<p class="muted">Last updated: 26 November 2026</p>
-<p>This policy explains what data the game TEN WORLDS (the “Game”) collects and why. The Game is published by
-TOSHKENT REKLAMA LLC (Tashkent, Uzbekistan), contact: <a href="mailto:bakhtiyor@tashkent-reklama.uz">bakhtiyor@tashkent-reklama.uz</a>.</p>
+<header class="hero">
+  <div class="in">
+    <img class="logo" src="img/logo.webp" alt="TEN WORLDS logo" width="900" height="613">
+    <h1>An action RPG across ten falling worlds</h1>
+    <p class="tag">The Rift is open. Fight through <b>10 worlds</b> and <b>100 waves</b>, defeat <b>10 bosses</b> and <b>28 mini-bosses</b>, and close the Abyss — alone or with a friend.</p>
+    <div class="cta">
+      <a href="https://apps.apple.com/app/id6838050526?pt=129339916&ct=site&mt=8" aria-label="Download TEN WORLDS on the App Store"><img src="img/appstore-badge.svg" alt="Download on the App Store" width="168" height="56"></a>
+      <a class="btn" href="https://wapxman.github.io/hero-walk/?src=site">▶ Play in your browser</a>
+    </div>
+    <div class="free">Free to play · iPhone & iPad · English & Russian voice-over · optional PRO removes ads</div>
+  </div>
+</header>
 
-<h2>1. No account, no personal profile</h2>
-<p>The Game does not ask for your name, e-mail, phone number, contacts, photos or precise location, and it has no user accounts.
-Your progress is stored on your device.</p>
+<main>
+  <section id="trailer">
+    <h2>Trailer</h2>
+    <video class="video" src="media/trailer.mp4" poster="img/trailer_poster.jpg" controls preload="none" playsinline></video>
+  </section>
 
-<h2>2. Game statistics (analytics)</h2>
-<p>To understand how players progress and to fix errors, the Game sends anonymous gameplay statistics to GameAnalytics:
-game events (for example, a world or wave started, completed or failed, items bought with in-game gold, cutscenes watched or skipped),
-technical information about the device and the app (device model, operating system, app version, language) and error reports.
-The data is linked to a random identifier created by the Game, not to your identity. You can turn statistics off at any time:
-Settings → Statistics. GameAnalytics privacy policy: <a href="https://gameanalytics.com/privacy">gameanalytics.com/privacy</a>.</p>
+  <section id="features">
+    <h2>What's inside</h2>
+    <div class="feat">
+      <div><b>10 worlds, 100 waves</b><span>From the Royal Castle to the Abyss — every world teaches you something new and hits harder.</span></div>
+      <div><b>10 bosses with phases</b><span>Each ruler of a world has its own skills, summons and leaps. Learn the patterns or fall.</span></div>
+      <div><b>28 mini-bosses & 34 villains</b><span>Butchers with chain hooks, witches, frost giants, mirror lords — no two waves feel the same.</span></div>
+      <div><b>54 items to build</b><span>Collect parts in the shop and assemble legendary items, relics and potions for your build.</span></div>
+      <div><b>Dash, skills, combos</b><span>Twin-stick action: dodge through attacks, chain four skills and level up to 100.</span></div>
+      <div><b>Online co-op for two</b><span>Invite a friend, fight side by side, shield each other and share the boss fights.</span></div>
+      <div><b>Hall of Trophies</b><span>Collect boss trophies and mini-boss medals, beat your records, fill the bestiary.</span></div>
+      <div><b>A story to uncover</b><span>"Heart of the Rift" — a fully voiced story told in animated chapters between worlds.</span></div>
+    </div>
+  </section>
 
-<h2>3. Advertising</h2>
-<p>The Game shows ads through Google AdMob. To show and measure ads and to prevent fraud, AdMob may collect your device’s
-advertising ID, IP address (used for approximate location), device information and interactions with ads. You can reset or
-delete the advertising ID and limit ad personalization in your device settings. Google’s policy:
-<a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+  <section id="heroes">
+    <h2>Choose your hero</h2>
+    <div class="heroes">
+      <div><b>Ganfaul — the armored mage</b><br><span style="color:var(--t2)">Ice staff, frost novas and heavy armor. Holds the line when the wave closes in.</span></div>
+      <div><b>Eira — the elven archer</b><br><span style="color:var(--t2)">Fast, long-range, shoots on the run. Kites bosses and never stops moving.</span></div>
+    </div>
+  </section>
 
-<h2>4. Purchases</h2>
-<p>The optional PRO purchase is processed by Google Play (or the App Store on iPhone). We never receive your card details;
-we only receive confirmation that the purchase was made, and a purchase event is recorded in the game statistics.</p>
+  <section id="worlds">
+    <h2>The ten worlds</h2>
+    <div class="gal">
+      <figure><img loading="lazy" src="img/01_world_01.webp" alt="TEN WORLDS gameplay — Royal Castle"><figcaption>World 1 — Royal Castle</figcaption></figure>
+      <figure><img loading="lazy" src="img/06_world_02.webp" alt="TEN WORLDS gameplay — Burning Village"><figcaption>World 2 — Burning Village</figcaption></figure>
+      <figure><img loading="lazy" src="img/02_world_03.webp" alt="TEN WORLDS gameplay — Autumn Forest"><figcaption>World 3 — Autumn Forest</figcaption></figure>
+      <figure><img loading="lazy" src="img/03_world_04_boss.webp" alt="TEN WORLDS boss fight — Cursed Swamp"><figcaption>World 4 — Cursed Swamp</figcaption></figure>
+      <figure><img loading="lazy" src="img/05_world_08_boss.webp" alt="TEN WORLDS boss fight — Fire Volcano"><figcaption>World 8 — Fire Volcano</figcaption></figure>
+      <figure><img loading="lazy" src="img/12_world_10.webp" alt="TEN WORLDS gameplay — The Abyss"><figcaption>World 10 — The Abyss</figcaption></figure>
+    </div>
+  </section>
 
-<h2>5. Online mode</h2>
-<p>When you play online, the Game connects to our game server to exchange game moves with the other player. No personal data
-is required or stored for this.</p>
+  <section id="bosses">
+    <h2>Meet the bosses</h2>
+    <div class="gal">
+      <figure><img loading="lazy" src="img/boss_01.webp" alt="Boss Brand, Iron Marshal of Horgat"><figcaption>Brand — Iron Marshal of Horgat</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss_02.webp" alt="Boss Doctor Morr"><figcaption>Doctor Morr — Lord of the Pestilence</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss_03.webp" alt="Boss Sissara"><figcaption>Sissara — Serpent Queen of Ess</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss_06.webp" alt="Boss Ilva"><figcaption>Ilva — Lady of Eternal Winter</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss_07.webp" alt="Boss Aurelius"><figcaption>Aurelius — Immortal Lord of Mirrors</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss_10.webp" alt="Boss Ardan"><figcaption>Ardan — the High Mage who opened the Rift</figcaption></figure>
+    </div>
+  </section>
 
-<h2>6. Sharing and storage</h2>
-<p>We do not sell personal data. Data is shared only with the services named above (GameAnalytics, Google AdMob, Google Play /
-App Store), which process it under their own privacy policies. All data is sent over encrypted connections (HTTPS/WSS).
-Statistics are kept only as long as needed to analyse the Game.</p>
+  <section id="faq">
+    <h2>FAQ</h2>
+    <dl class="faq">
+      <dt>Is TEN WORLDS free?</dt><dd>Yes. The game is free on the App Store. An optional one-time PRO purchase removes ads.</dd>
+      <dt>Which devices are supported?</dt><dd>iPhone and iPad. You can also try the game right in your browser.</dd>
+      <dt>Can I play with a friend?</dt><dd>Yes — "Together online" lets two players fight through the waves side by side.</dd>
+      <dt>Is there an Android version?</dt><dd>It is coming to Google Play soon. Until then, Android players can play in the browser.</dd>
+    </dl>
+  </section>
 
-<h2>7. Children</h2>
-<p>The Game is not directed to children under 13 and we do not knowingly collect data from them.</p>
+  <section id="ru" class="ru">
+    <b>По-русски.</b> TEN WORLDS — бесплатная экшен-RPG для iPhone и iPad: 10 миров, 100 волн, 10 боссов и 28 мини-боссов, 54 предмета, игра вдвоём онлайн, полная русская озвучка.
+    <a href="https://apps.apple.com/app/id6838050526?pt=129339916&ct=site_ru&mt=8">Скачать в App Store</a> · <a href="https://wapxman.github.io/hero-walk/?src=site_ru">Играть в браузере</a>
+  </section>
+</main>
 
-<h2>8. Your choices and contact</h2>
-<p>You can turn off statistics in the Game settings, limit ad personalization in your device settings, or delete the Game to
-stop all data collection. For questions or a request to delete statistics linked to your device, write to
-<a href="mailto:bakhtiyor@tashkent-reklama.uz">bakhtiyor@tashkent-reklama.uz</a>. We may update this policy; the date above shows the latest version.</p>
-
-<hr id="ru">
-<h1>TEN WORLDS — Политика конфиденциальности</h1>
-<p class="muted">Обновлено: 26 ноября 2026 г.</p>
-<p>Здесь написано, какие данные собирает игра TEN WORLDS («Игра») и зачем. Издатель — ООО «TOSHKENT REKLAMA» (Ташкент, Узбекистан),
-связь: <a href="mailto:bakhtiyor@tashkent-reklama.uz">bakhtiyor@tashkent-reklama.uz</a>.</p>
-
-<h2>1. Без аккаунта и личного профиля</h2>
-<p>Игра не спрашивает имя, почту, телефон, контакты, фото и точное местоположение, аккаунтов в ней нет. Прогресс хранится на вашем устройстве.</p>
-
-<h2>2. Статистика игры</h2>
-<p>Чтобы понимать, как проходят игру, и исправлять ошибки, Игра отправляет обезличенную статистику в GameAnalytics: игровые события
-(например, начат, пройден или проигран мир или волна, куплены предметы за игровое золото, ролик досмотрен или пропущен), сведения
-об устройстве и приложении (модель, система, версия, язык) и отчёты об ошибках. Данные привязаны к случайному номеру, который создаёт
-Игра, а не к вашей личности. Статистику можно выключить в любой момент: Настройки → Статистика.</p>
-
-<h2>3. Реклама</h2>
-<p>Игра показывает рекламу через Google AdMob. Чтобы показывать и учитывать рекламу и защищаться от мошенничества, AdMob может собирать
-рекламный идентификатор устройства, IP-адрес (по нему — примерное местоположение), сведения об устройстве и действия с рекламой.
-Сбросить рекламный идентификатор и ограничить персонализацию можно в настройках устройства.</p>
-
-<h2>4. Покупки</h2>
-<p>Покупку PRO проводит Google Play (на iPhone — App Store). Данные карты мы не получаем, только подтверждение покупки; в статистике
-отмечается событие покупки.</p>
-
-<h2>5. Игра по сети</h2>
-<p>В сетевой игре Игра соединяется с нашим сервером, чтобы передавать ходы между игроками. Личные данные для этого не нужны и не хранятся.</p>
-
-<h2>6. Передача и хранение</h2>
-<p>Мы не продаём данные. Данные получают только названные сервисы (GameAnalytics, Google AdMob, Google Play / App Store) и обрабатывают
-их по своим правилам. Всё передаётся по защищённым соединениям (HTTPS/WSS). Статистика хранится столько, сколько нужно для анализа Игры.</p>
-
-<h2>7. Дети</h2>
-<p>Игра не предназначена для детей младше 13 лет, и мы сознательно не собираем их данные.</p>
-
-<h2>8. Ваш выбор и связь</h2>
-<p>Статистику можно выключить в настройках Игры, персонализацию рекламы — в настройках устройства, а удаление Игры прекращает любой сбор.
-Вопросы и просьбы удалить статистику, связанную с вашим устройством: <a href="mailto:bakhtiyor@tashkent-reklama.uz">bakhtiyor@tashkent-reklama.uz</a>.
-Политику можно обновлять; дата вверху показывает последнюю версию.</p>
+<footer>
+  <a href="https://www.instagram.com/tenworlds.official/">Instagram</a>
+  <a href="presskit.html">Press kit</a>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="mailto:bakhtiyor@tashkent-reklama.uz">Contact</a>
+  <div style="margin-top:10px">© 2026 TEN WORLDS · PALLADIUM</div>
+</footer>
 </body>
 </html>

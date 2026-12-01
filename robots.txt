@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wapxman.github.io/ten-worlds/sitemap.xml
